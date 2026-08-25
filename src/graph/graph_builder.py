@@ -35,6 +35,8 @@ class GraphBuilder:
         
         This method initializes a chatbot node with tool capabilities using the "ChatbotWithToolNode" class and integrates it into the graph.
         The chatbot node is set the entry of the graph.
+        "When using tavily_search, always call it with a single 'query' string parameter (a search query), never a 'url' parameter."
+        Keep the final answer sort & brief. Final response should be of less thn 100 words.
         """
         ## Define the tool and tool node
         tools = get_tools()
@@ -46,11 +48,13 @@ class GraphBuilder:
         ## Defne the chatbot node
         obj_chatbot_with_tool_node = ChatbotWithToolNode(llm)
         chatbot_node = obj_chatbot_with_tool_node.create_chatbot_with_tools(tools)
+        summarise_node = obj_chatbot_with_tool_node.summarise_response
         print("Chatbot node in Graph")
 
         ## Add nodes
         self.graph_builder.add_node("chatbot",chatbot_node)
         self.graph_builder.add_node("tools",tool_node)
+        self.graph_builder.add_node("summarise",summarise_node)
         #print(f"Process: {self.basic_chatbot_node.process}")
         print("START Chatbot")
         self.graph_builder.add_edge(START,"chatbot")
@@ -59,7 +63,8 @@ class GraphBuilder:
         print("Chatbot conditional edge")
         self.graph_builder.add_edge("tools","chatbot")
         print("tool chatbot")
-        self.graph_builder.add_edge("chatbot",END)
+        self.graph_builder.add_edge("chatbot","summarise")
+        self.graph_builder.add_edge("summarise",END)
         print(f"Chatbot with Tools Loaded")
 
 

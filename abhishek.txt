@@ -1,0 +1,37 @@
+Hi, My name is Abhishek Pandey. I am based out of Vapi, Gujarat. I have completed my Masters in Data Science & BDA from MIT WPU.
+I have done my internship as Deep Learning Intern at AlgoAnalytics where I have worked on a Face 
+Verification Model where I have made a python api script using flask to take an image input & a video input and 
+compare the similarity between their faces using multiple LLM Models. 
+Background
+
+Applied ML/AI practitioner based in Vapi, Gujarat, with UP connections
+Worked at Atain (formerly IGT Solutions) for ~5 years in QA automation, data analytics, and applied AI/ML, until leaving in June 2026
+M.Sc. Data Science & Big Data Analytics (MIT-WPU), B.Sc. Computer Science (SSR College, Silvassa)
+AWS Certified Cloud Practitioner + AWS Certified AI Practitioner
+Core stack: RetinaFace, ArcFace, FastAPI, PyTorch, ChromaDB, LangChain, LangGraph, Groq
+Focused on offline-first, locally runnable AI — with an eye toward Tier 2 Indian market products
+
+Currently
+
+Job hunting for AI/ML Engineer roles, including open to walk-in interviews
+
+Projects you've built/are building
+
+Attendance system: FastAPI + RetinaFace + ArcFace, Excel export, evolved from an earlier face-verification ensemble app
+DocMind: offline RAG chatbot (ChromaDB + Ollama), plus a Medical Report Explainer RAG
+Blog writer agent: FastAPI + LangGraph binding Tavily search to an LLM, outputs Markdown
+Mutual fund RAG bot: LangGraph + Groq models + Streamlit, organized into State/Node/UI/Graph folders
+Multi-tool LangGraph agent: Arxiv + Wikipedia + Tavily search integration
+"Assignment 5" / AI Future Skills Intelligence Engine: LangGraph pipeline mapping Process→Activity→Role→Skill→AI Impact for the textile industry, hybrid structured+RAG Q&A in Streamlit
+
+Other technical work
+
+Laptop research for AI/ML workloads (RTX 5060/5070 configs, India pricing)
+Databricks Data Engineer Associate exam prep
+NLP fundamentals from scratch, computer vision math (Harris Corner, watershed, face alignment)
+Various tools: invoice generator, image compressor CLI, passport photo generator, QR/PDF utilities
+
+Personal interests
+
+Domestic travel in India, cricket, Hindi/Gujarati content
+Stock market investing — holds HCLTech, Affle, Tata Power, and other Indian equities
