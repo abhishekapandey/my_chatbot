@@ -35,11 +35,15 @@ def mychatbot():
                 return
             # Initialize and set up the graph based on use case
             usecase= user_input.get("selected_usecase")
+            
+            
 
             if not usecase:
                 st.error("Error: No use case selected")
                 return
+            
             ## Graph Builder
+            print(user_input)
             graph_builder = GraphBuilder(model)
             
             

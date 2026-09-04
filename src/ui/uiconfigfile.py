@@ -15,3 +15,6 @@ class Config:
     
     def get_page_title(self):
         return self.config["DEFAULT"].get("PAGE_TITLE")
+
+    def get_file_loader_option(self):
+        return self.config["DEFAULT"].get("FILE_TYPE_OPTIONS")

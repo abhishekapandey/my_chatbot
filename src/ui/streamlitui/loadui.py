@@ -9,7 +9,7 @@ class LoadStreamLitUI:
 
     def load_streamlit_ui(self):
         st.set_page_config(page_title= "" + self.config.get_page_title(), layout="wide")
-        st.header("" + self.config.get_page_title())
+        st.header(f"{self.config.get_page_title()}")
 
         with st.sidebar:
             # Get options from config
@@ -30,11 +30,15 @@ class LoadStreamLitUI:
 
             # Use Case Selection
             self.user_controls["selected_usecase"] = st.selectbox("Select Usecases", usecase_options)
-            if self.user_controls["selected_usecase"]=="Chatbot with Tools & Memory":
-                self.user_controls["TAVILY_API_KEY"] = st.session_state["TAVILY_API_KEY"] = st.text_input("Tavily API Key", type="password")
-
-
-
+            #if self.user_controls["selected_usecase"]=="Chatbot with RAG + Tool + Memory":
+                #self.user_controls["TAVILY_API_KEY"] = st.session_state["TAVILY_API_KEY"] = st.text_input("Tavily API Key", type="password")
+                #file_type_options = self.config.get_file_loader_option()
+                #self.user_controls["file_type_options"] = st.session_state["file_type_options"] = st.selectbox("Select File Type",file_type_options)
+                #self.user_controls["file_path"] =st.session_state["file_path"] = st.file_uploader("Upload TXT file",type=["txt"])
+                #self.user_controls["chunk_size"] =st.session_state["chunk_size"] = st.number_input("Give Chunk Size")
+                #self.user_controls["chunk_overlap"] =st.session_state["chunk_overlap"] = st.number_input("Give Chunk Overlap Size")
+                
+                
         return self.user_controls
 
 

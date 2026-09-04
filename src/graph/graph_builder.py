@@ -87,6 +87,13 @@ class GraphBuilder:
         
             return compiled_graph
 
+        elif usecase== "Chatbot with RAG + Tool + Memory":
+            self.chatbot_with_tools_graph()
+                            
+            compiled_graph = self.graph_builder.compile(checkpointer=memory)
+                
+            return compiled_graph
+
 
 
 

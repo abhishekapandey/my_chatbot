@@ -1,4 +1,4 @@
-Hi, My name is Abhishek Pandey. I am based out of Vapi, Gujarat. I have completed my Masters in Data Science & BDA from MIT WPU.
+Hi, My naHme is Abhishek Pandey. I am based out of Vapi, Gujarat. I have completed my Masters in Data Science & BDA from MIT WPU.
 I have done my internship as Deep Learning Intern at AlgoAnalytics where I have worked on a Face 
 Verification Model where I have made a python api script using flask to take an image input & a video input and 
 compare the similarity between their faces using multiple LLM Models. 
@@ -35,3 +35,5 @@ Personal interests
 
 Domestic travel in India, cricket, Hindi/Gujarati content
 Stock market investing — holds HCLTech, Affle, Tata Power, and other Indian equities
+
+Studies:- I have done my Masters in Data Science & Big Data Analytics from MIT WPU, Pune. My Bachelors in CS was from SSR ACS, Pune
